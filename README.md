@@ -21,3 +21,8 @@ When you upload an image, the system performs a series of steps to find visually
 
 Think of every image having a unique **numerical fingerprint**.
 The engine simply finds other fingerprints that look the most alike.
+
+### 📄 Inspiration
+
+Inspired by:
+[Build Your Own Image Search Engine](https://medium.com/@asirabdelhady/build-your-own-image-search-engine-a-complete-guide-to-visual-similarity-search-dddf2cd6f309)
