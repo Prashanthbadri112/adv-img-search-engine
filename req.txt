@@ -1,0 +1,11 @@
+fastapi 
+uvicorn[standard] 
+python-multipart
+torch 
+torchvision 
+pillow 
+requests 
+elasticsearch 
+python-dotenv
+redis
+pymango
